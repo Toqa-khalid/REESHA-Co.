@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<catalog store="Reesha &amp; Co" city="Riyadh">
+
+    <product id="p1" category="paints">
+        <name>Acrylic Tube - 75 ml</name>
+        <description>Heavy body acrylic paint for canvas &amp; wood.</description>
+        <price currency="SAR">18.00</price>
+        <image>acrylic.png</image>
+        <inStock>true</inStock>
+    </product>
+
+    <product id="p2" category="brushes">
+        <name>Brush Set - 16 Pieces</name>
+        <description>Round &amp; liner brushes with nickel ferrules.</description>
+        <price currency="SAR">65.00</price>
+        <image>brushes.png</image>
+        <inStock>true</inStock>
+    </product>
+
+    <product id="p3" category="paper">
+        <name>Colored Pencils - 120</name>
+        <description>Artist grade pencils in a metal tin, soft &amp; break resistant.</description>
+        <price currency="SAR">189.00</price>
+        <image>pencils.png</image>
+        <inStock>false</inStock>
+    </product>
+
+</catalog>

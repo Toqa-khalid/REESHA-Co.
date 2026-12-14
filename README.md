@@ -131,9 +131,9 @@ simple enough to explain line by line.
 <div align="center">
 <br>
 
-**Toqa Alfaqeeh**
+**E.Toqa **
 
-Software Engineering · University of Ha'il
+Software Engineering · Uoh
 
 <sub>Built by hand. No frameworks were harmed in the making of this shop.</sub>
 

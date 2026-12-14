@@ -17,7 +17,7 @@
 </div>
 
 <div align="center">
-  <img src="screenshots/home.png" alt="Home page" width="900">
+  <img src="home.png" alt="Home page" width="900">
 </div>
 
 <br>
@@ -39,7 +39,7 @@ Hand‑written HTML, CSS, JavaScript, PHP and MySQL — **no frameworks, no libr
 
 ### Browse the catalogue
 
-<img src="screenshots/categories.png" alt="Categories and best sellers" width="900">
+<img src="categories.png" alt="Categories and best sellers" width="900">
 
 <br><br>
 
@@ -48,7 +48,7 @@ Hover an image to zoom it, open a card to read the details.
 
 <br>
 
-<img src="screenshots/products.png" alt="Products page" width="900">
+<img src="products.png" alt="Products page" width="900">
 
 <br><br>
 
@@ -58,7 +58,7 @@ Hover an image to zoom it, open a card to read the details.
 
 ### Place an order
 
-<img src="screenshots/order.png" alt="Order form" width="560">
+<img src="order.png" alt="Order form" width="560">
 
 <br><br>
 
@@ -73,7 +73,7 @@ the first layer can always be switched off.
 
 ### Run the shop
 
-<img src="screenshots/add-product.png" alt="Add product form" width="900">
+<img src="add-product.png" alt="Add product form" width="900">
 
 <br><br>
 
